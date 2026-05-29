@@ -2,7 +2,7 @@
 
 A simple project to get started with GitHub.
 
-## Getting Stated
+## Getting Started
 
 Clone the repo and explore the files.
 
